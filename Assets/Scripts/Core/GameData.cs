@@ -17,7 +17,14 @@ public class GameData : MonoBehaviour
 
     private void Start()
     {
-        Debug.Log(currentPuzzle.puzzleName);
+        if (currentPuzzle == null)
+        {
+            Debug.LogError("No PuzzleData assigned to GameData!");
+        }
+        else
+        {
+            Debug.Log($"Current Puzzle : {currentPuzzle.puzzleName}");
+        }
     }
 
     private void Awake()
@@ -30,9 +37,11 @@ public class GameData : MonoBehaviour
         }
 
         Instance = this;
-        DontDestroyOnLoad(gameObject);
 
         Debug.Log("GameData Persistent");
+
+      currentLevel=  PlayerPrefs.GetInt("CurrentLevel", 1);
+
     }
 
     // Collect a puzzle piece

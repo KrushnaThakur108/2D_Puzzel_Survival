@@ -5,6 +5,16 @@ public class PuzzleCompleteUI : MonoBehaviour
 {
     public void ContinueGame()
     {
-        SceneManager.LoadScene("MazeScene");
+        GameManager.Instance.isNextButtonPressed = true;
+        ResetCount();
+        Debug.Log("Piece count reset ");
+        
+        SceneManager.LoadScene("MainMenu");
     }
+
+    public void ResetCount()
+    {
+        GameData.Instance.ClearCollectedPieces();
+    }
+
 }

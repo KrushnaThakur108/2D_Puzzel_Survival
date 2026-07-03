@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0645935418aa1844b7718d868fb3a2f, type: 3}
+  m_Name: Puzzle_02
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleData
+  puzzleID: 2
+  puzzleName: Snow World
+  rows: 3
+  columns: 3
+  fullPuzzleImage: {fileID: 1635122074530919071, guid: 012a29b94baf6c94bab4679d8e90341d, type: 3}
+  pieceSprites:
+  - {fileID: -2881153361452567337, guid: 9171c54ddcae35d49abf6820645b0625, type: 3}
+  - {fileID: 2495151836242975380, guid: 04ae6feb1301e644daf3b5a24603e1a5, type: 3}
+  - {fileID: -8296154925687745964, guid: a83a31d322c53e049919fe6d2a55eb81, type: 3}
+  - {fileID: -8999379887769602326, guid: f936b56a82eddf746848acf904e470da, type: 3}
+  - {fileID: -115537117235813527, guid: 8dffc2d0890179d438d242cb58b4bb26, type: 3}
+  - {fileID: -4435315769244218411, guid: 9fe988b1576453f4f8c254405426fb11, type: 3}
+  - {fileID: -2988238063074290070, guid: 9ac8b08c6178b4641b4cc828eb99c46a, type: 3}
+  - {fileID: 7625265356547877125, guid: 1887a3f95df4f6e438f60cd13ba2a336, type: 3}
+  - {fileID: -1423813715535045959, guid: 92b24ef4b5515ec428f559c744217d23, type: 3}

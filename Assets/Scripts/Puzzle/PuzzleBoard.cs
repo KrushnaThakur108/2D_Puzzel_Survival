@@ -122,6 +122,8 @@ public class PuzzleBoard : MonoBehaviour
         if (completePanel != null)
         {
             completePanel.SetActive(true);
+
+            PlayerPrefs.SetInt("CurrentLevel", GameData.Instance.currentLevel + 1);
         }
     }
 

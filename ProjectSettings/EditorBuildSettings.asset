@@ -9,11 +9,20 @@ EditorBuildSettings:
     path: Assets/Scenes/MainMenu.unity
     guid: 09f80f21f0a94c142b8cd2a3716c06ad
   - enabled: 1
-    path: Assets/Scenes/MazeScene.unity
+    path: Assets/Scenes/Tutorial/Level_01_Maze.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
-    path: Assets/Scenes/PuzzleScene.unity
+    path: Assets/Scenes/Tutorial/Puzzle_01.unity
     guid: f0f54f58c0978ed43a618d12604957dd
+  - enabled: 1
+    path: Assets/Scenes/World_01/Level_02_Maze.unity
+    guid: a229871648eb7d647b259901e6441659
+  - enabled: 1
+    path: Assets/Scenes/World_01/Level_03_Maze.unity
+    guid: 5b8351355cbec64478d912a825d81e46
+  - enabled: 1
+    path: Assets/Scenes/World_01/Puzzle_02.unity
+    guid: 9491ccff3e1dbbb47b263f2bc12ffec8
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

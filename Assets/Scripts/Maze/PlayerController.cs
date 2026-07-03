@@ -12,7 +12,7 @@ public class PlayerController : MonoBehaviour
     private Animator playerAnimator;
 
     private Vector2 movement;
-
+    float lastX, lastY;
     void Start()
     {
         playerRb = GetComponent<Rigidbody2D>();
@@ -61,8 +61,15 @@ public class PlayerController : MonoBehaviour
         {
             playerAnimator.SetFloat("MoveX", movement.x);
             playerAnimator.SetFloat("MoveY", movement.y);
+            lastX = movement.x;
+            lastY = movement.y;
+        }
+        else
+        {
+            playerAnimator.SetFloat("lastX", lastX);
+            playerAnimator.SetFloat("lastY", lastY);
         }
 
-        playerAnimator.SetFloat("Speed", movement.sqrMagnitude);
+            playerAnimator.SetFloat("Speed", movement.sqrMagnitude);
     }
 }

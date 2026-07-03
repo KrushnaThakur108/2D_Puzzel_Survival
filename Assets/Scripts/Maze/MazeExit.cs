@@ -14,11 +14,12 @@ public class MazeExit : MonoBehaviour
 
     private bool isUnlocked;
 
+    [SerializeField] private string nextSceneName = "Puzzle_01";
+
     // Update is called once per frame
     void Update()
     {
-        bool shouldUnlock =
-            GameData.Instance.HasRequiredPieces(piecesRequired);
+        bool shouldUnlock = GameData.Instance.HasRequiredPieces(piecesRequired);
 
         if (shouldUnlock != isUnlocked)
         {
@@ -26,8 +27,7 @@ public class MazeExit : MonoBehaviour
 
             if (exitRenderer != null)
             {
-                exitRenderer.color =
-                    isUnlocked ? unlockedColor : lockedColor;
+                exitRenderer.color = isUnlocked ? unlockedColor : lockedColor;
             }
         }
     }
@@ -40,7 +40,8 @@ public class MazeExit : MonoBehaviour
         if (!other.CompareTag("Player"))
             return;
 
-        SceneManager.LoadScene("PuzzleScene");
+        Debug.Log("nextSceneName" + nextSceneName);
+        SceneManager.LoadScene(nextSceneName);
     }
 
 }

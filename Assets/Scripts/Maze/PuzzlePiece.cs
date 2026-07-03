@@ -7,11 +7,9 @@ public class PuzzlePiece : MonoBehaviour
 
     private Vector3 startPos;
 
-    [SerializeField]
-    private float floatAmount = 0.1f;
+    [SerializeField] private float floatAmount = 0.1f;
 
-    [SerializeField]
-    private float floatSpeed = 2f;
+    [SerializeField] private float floatSpeed = 2f;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -28,11 +26,7 @@ public class PuzzlePiece : MonoBehaviour
 
     void Update()
     {
-    transform.position =
-     startPos +
-     Vector3.up *
-     Mathf.Sin(Time.time * floatSpeed) *
-     floatAmount;
+    transform.position = startPos + Vector3.up * Mathf.Sin(Time.time * floatSpeed) * floatAmount;
     }
 
     // Update is called once per frame
